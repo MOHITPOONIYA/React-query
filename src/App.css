@@ -1,0 +1,73 @@
+body{
+  background-color: #17202a;
+}
+
+html{
+  font-size: 62.55;
+  font-family: "urbanist";
+}
+
+p,a,li,input{
+  font-size: 1.7rem;
+  letter-spacing: 0.12rem;
+  line-height: 1.5;
+  color: #fff;
+  list-style: none;
+}
+
+li {
+  background-color: #1abc9c;
+  margin: 6px;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: background 0.3s ease;
+}
+
+li p:nth-child(2) {
+  color: #ffeb3b;
+}
+
+li:hover {
+  background-color: #16a085;
+}
+
+h1{
+  color: #fff;
+  text-align: center;
+  font-size: 3.4rem;
+  text-decoration: underline;
+  font-family: "syne";
+  letter-spacing: 0.1rem;
+}
+
+button{
+  padding: 0rem 1.2rem;
+  border-radius: 0.3rem;
+  height: 4rem;
+
+}
+
+.accordion-grid{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.accordion-question{
+  font-weight: bold;
+  font-family: "Syne";
+  letter-spacing: 0.1rem;
+  font-size: 1.7rem;
+}
+
+
+footer{
+  height: 10rem;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center  ;
+}
